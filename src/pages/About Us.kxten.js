@@ -1,0 +1,51 @@
+import { applyClassMap, bindRevealMotion } from 'public/mithronUi';
+
+$w.onReady(function () {
+  applyClassMap($w, {
+    '#page1': ['mithron-page'],
+    '#section4': ['mithron-hero', 'mithron-cinematic'],
+    '#section5': ['mithron-section'],
+    '#section6': ['mithron-section'],
+    '#section7': ['mithron-section'],
+    '#section8': ['mithron-section'],
+    '#box1': ['mithron-panel', 'mithron-hud-line'],
+    '#box2': ['mithron-card'],
+    '#box3': ['mithron-card'],
+    '#box4': ['mithron-card'],
+    '#box5': ['mithron-card'],
+    '#box6': ['mithron-card'],
+    '#box7': ['mithron-card'],
+    '#box8': ['mithron-card'],
+    '#box9': ['mithron-card'],
+    '#box10': ['mithron-card'],
+    '#box11': ['mithron-card'],
+    '#box12': ['mithron-panel'],
+    '#box13': ['mithron-panel'],
+    '#box14': ['mithron-panel'],
+    '#box15': ['mithron-product-card'],
+    '#box16': ['mithron-card'],
+    '#box17': ['mithron-panel'],
+    '#box18': ['mithron-panel'],
+    '#repeater1': ['mithron-panel'],
+    '#repeater2': ['mithron-panel'],
+    '#imageX1': ['mithron-image-frame'],
+    '#imageX2': ['mithron-image-frame'],
+    '#text3': ['mithron-page-title'],
+    '#text4': ['mithron-copy'],
+    '#text12': ['mithron-copy'],
+    '#text13': ['mithron-copy'],
+    '#text20': ['mithron-heading'],
+  });
+
+  bindRevealMotion($w, [
+    '#section5',
+    '#section6',
+    '#section7',
+    '#section8',
+    '#box5',
+    '#box9',
+    '#box13',
+    '#box15',
+    '#box18',
+  ]);
+});
